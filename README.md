@@ -14,8 +14,8 @@ npm run dev      # local preview
 npm run build    # builds to dist/ and indexes search
 ```
 
-## Deploy (Cloudflare Pages or Netlify)
-Build command `npm run build`, output directory `dist`, then add `library.bayaninstitute.net` as the custom domain.
+## Deploy (GitHub Pages)
+Push to `main` and the workflow in `.github/workflows/deploy.yml` builds and publishes. In the repo: Settings > Pages > Source = GitHub Actions, then set the custom domain to `library.bayaninstitute.net` and tick Enforce HTTPS. DNS: add a CNAME record `library` pointing to `YOUR-USER.github.io`.
 If you ever delete the project, delete the `library` DNS record too (prevents subdomain takeover).
 
 ## Safety rules
