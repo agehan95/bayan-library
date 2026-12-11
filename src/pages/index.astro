@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const k = (await getCollection('khutbahs', e => !e.data.draft)).sort((a,b)=>+b.data.date-+a.data.date).slice(0,5);
+const p = (await getCollection('prep', e => !e.data.draft)).sort((a,b)=>+b.data.date-+a.data.date).slice(0,5);
+---
+<Base title="Home">
+  <h1>Bayan Library</h1>
+  <p>An open library from Bayan Institute: khutbah texts and preparation material for youth competitions.</p>
+  <h2>Latest khutbahs</h2>
+  <ul class="list">{k.map(e => <li><a href={`/khutbahs/${e.id}/`}>{e.data.title}</a><div class="meta">{e.data.date.toISOString().slice(0,10)}</div></li>)}</ul>
+  <p><a href="/khutbahs/">All khutbahs &rarr;</a></p>
+  <h2>Latest competition prep</h2>
+  <ul class="list">{p.map(e => <li><a href={`/prep/${e.id}/`}>{e.data.title}</a><div class="meta">{e.data.category}</div></li>)}</ul>
+  <p><a href="/prep/">All prep material &rarr;</a></p>
+</Base>

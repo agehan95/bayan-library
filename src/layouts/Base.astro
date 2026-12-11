@@ -1,0 +1,33 @@
+---
+const { title, description = 'Open library of khutbahs and youth competition prep from Bayan Institute.', pagefind = false } = Astro.props;
+const full = title === 'Home' ? 'Bayan Library' : `${title} | Bayan Library`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="alternate" type="application/rss+xml" title="Bayan Library" href="/rss.xml" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">Bayan Library</a>
+      <nav>
+        <a href="/khutbahs/">Khutbahs</a>
+        <a href="/prep/">Competition Prep</a>
+        <a href="/search/">Search</a>
+        <a href="/rss.xml">RSS</a>
+      </nav>
+    </header>
+    <main data-pagefind-body={pagefind ? '' : undefined}>
+      <slot />
+    </main>
+    <footer>
+      <p>Content is licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> unless noted. Quran and hadith translations remain under their own licences.</p>
+      <p>&copy; Bayan Institute</p>
+    </footer>
+  </body>
+</html>
