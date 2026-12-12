@@ -1,3 +1,4 @@
-:root { --sl-color-accent-low:#d8efe8; --sl-color-accent:#1f6f5c; --sl-color-accent-high:#124236; }
-:root[data-theme='dark'] { --sl-color-accent-low:#16352d; --sl-color-accent:#2f9a80; --sl-color-accent-high:#bfe8dc; }
-.bayan-footer { margin-top:2rem; font-size:var(--sl-text-sm); color:var(--sl-color-gray-3); }
+/* Bayan Institute colours */
+:root { --sl-color-accent-low:#2b3361; --sl-color-accent:#3d55b8; --sl-color-accent-high:#c3cdf7; }
+:root[data-theme='light'] { --sl-color-accent-low:#e8ebf7; --sl-color-accent:#1b2e7a; --sl-color-accent-high:#0f1b4c; }
+.bayan-footer { margin-top:2rem; font-size:var(--sl-text-sm); color:var(--sl-color-gray-3); border-top:2px solid #f5a623; padding-top:1rem; }

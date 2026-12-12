@@ -9,6 +9,8 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Bayan Learn',
+      logo: { src: './src/assets/bayan-logo.png', alt: '' },
+      favicon: '/favicon.png',
       description: 'Open learning resources from Bayan Institute.',
       sidebar: [
         { label: 'Home', link: '/' },
