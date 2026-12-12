@@ -1,7 +1,22 @@
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
+import starlight from '@astrojs/starlight';
+import { visibleSections } from './sections.mjs';
+
+const sections = visibleSections(process.argv.includes('dev'));
 
 export default defineConfig({
-  site: 'https://library.bayaninstitute.net',
-  integrations: [sitemap()],
+  site: 'https://learn.bayaninstitute.net',
+  integrations: [
+    starlight({
+      title: 'Bayan Learn',
+      description: 'Open learning resources from Bayan Institute.',
+      sidebar: [
+        { label: 'Home', link: '/' },
+        ...sections.map(({ dir, label }) => ({ label, items: [{ autogenerate: { directory: dir } }] })),
+      ],
+      components: { Footer: './src/components/Footer.astro' },
+      head: [{ tag: 'link', attrs: { rel: 'alternate', type: 'application/rss+xml', title: 'Bayan Learn', href: '/rss.xml' } }],
+      customCss: ['./src/styles/custom.css'],
+    }),
+  ],
 });

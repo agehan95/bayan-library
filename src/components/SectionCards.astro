@@ -1,0 +1,14 @@
+---
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { getCollection } from 'astro:content';
+import { visibleSections } from '../../sections.mjs';
+
+const pages = await getCollection('docs', (e) => import.meta.env.DEV || !e.data.draft);
+const cards = visibleSections(import.meta.env.DEV).map((s) => {
+  const first = pages.filter((p) => p.id.startsWith(`${s.dir}/`)).sort((a, b) => a.id.localeCompare(b.id))[0];
+  return { ...s, href: first && `/${first.id}/` };
+}).filter((s) => s.href);
+---
+{cards.length
+  ? <CardGrid>{cards.map((c) => <LinkCard title={c.label} description={c.about} href={c.href} />)}</CardGrid>
+  : <p>The first material is being prepared.</p>}

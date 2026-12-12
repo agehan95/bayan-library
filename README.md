@@ -1,25 +1,27 @@
-# Bayan Library
+# Bayan Learn
 
-Static site (Astro + Pagefind) for library.bayaninstitute.net.
+Open learning site (Astro + Starlight) for learn.bayaninstitute.net. Menu, mobile menu and search come with Starlight.
 
 ## Write
-- Khutbahs: add a `.md` file in `src/content/khutbahs/`
-- Competition prep: add a `.md` file in `src/content/prep/`
-- Set `draft: true` in the front matter to hide a page.
+- Add a `.md` file under `src/content/docs/<section>/`.
+- A section appears on the site once it has a page without `draft: true`.
+- `npm run dev` shows drafts too; the published build never does.
+- A new section: add a folder and one line in `sections.mjs`.
+- Record `sources`, `reviewedBy` and `reviewedOn` in the front matter.
 
 ## Run
 ```
 npm install
-npm run dev      # local preview
-npm run build    # builds to dist/ and indexes search
+npm run dev
+npm run build
 ```
 
 ## Deploy (GitHub Pages)
-Push to `main` and the workflow in `.github/workflows/deploy.yml` builds and publishes. In the repo: Settings > Pages > Source = GitHub Actions, then set the custom domain to `library.bayaninstitute.net` and tick Enforce HTTPS. DNS: add a CNAME record `library` pointing to `YOUR-USER.github.io`.
-If you ever delete the project, delete the `library` DNS record too (prevents subdomain takeover).
+Push to `main` and `.github/workflows/deploy.yml` builds and publishes. In the repo: Settings > Pages > Source = GitHub Actions, set the custom domain to `learn.bayaninstitute.net` and tick Enforce HTTPS. DNS: CNAME record `learn` pointing to `YOUR-USER.github.io`.
+If you ever remove the site, remove that DNS record too.
 
 ## Safety rules
-- No secrets, tokens or `.env` files in this repo.
+- No secrets, tokens or `.env` files.
+- No teacher answer keys, private event notes or unreleased competition questions. Drafts here are readable on GitHub.
 - No names, photos or results of minors without parental consent.
-- Cite sources; check licences before republishing third-party text.
-- Keep Bayan app cookies host-only (no `Domain=.bayaninstitute.net`).
+- Check licences before republishing third-party text.

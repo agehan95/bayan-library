@@ -1,0 +1,3 @@
+:root { --sl-color-accent-low:#d8efe8; --sl-color-accent:#1f6f5c; --sl-color-accent-high:#124236; }
+:root[data-theme='dark'] { --sl-color-accent-low:#16352d; --sl-color-accent:#2f9a80; --sl-color-accent-high:#bfe8dc; }
+.bayan-footer { margin-top:2rem; font-size:var(--sl-text-sm); color:var(--sl-color-gray-3); }

@@ -1,28 +1,19 @@
-import { defineCollection, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
+import { docsLoader } from '@astrojs/starlight/loaders';
+import { docsSchema } from '@astrojs/starlight/schema';
 
-const khutbahs = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/khutbahs' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    speaker: z.string().optional(),
-    tags: z.array(z.string()).default([]),
-    summary: z.string().optional(),
-    draft: z.boolean().default(false),
+export const collections = {
+  docs: defineCollection({
+    loader: docsLoader(),
+    schema: docsSchema({
+      extend: z.object({
+        date: z.coerce.date().optional(),
+        speaker: z.string().optional(),
+        sources: z.array(z.string()).default([]),
+        reviewedBy: z.string().optional(),
+        reviewedOn: z.coerce.date().optional(),
+      }),
+    }),
   }),
-});
-
-const prep = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/prep' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    category: z.string().default('General'),
-    tags: z.array(z.string()).default([]),
-    summary: z.string().optional(),
-    draft: z.boolean().default(false),
-  }),
-});
-
-export const collections = { khutbahs, prep };
+};
