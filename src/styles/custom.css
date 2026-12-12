@@ -47,6 +47,6 @@ h1#_top { letter-spacing:-.02em; }
 
 /* home: the hero replaces the page title */
 .content-panel:has(+ .content-panel .bl-hero) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); padding:0; }
-.bl-hero + * { margin-top:0; }
+.bl-hero + .bl-grid { margin-top:1.5rem; }
 .bl-hero h2 { line-height:1.25; }
 .bl-button + * , p:has(.bl-button) + p { margin-top:.6rem; }
