@@ -1,14 +1,22 @@
 ---
-import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import { getCollection } from 'astro:content';
 import { visibleSections } from '../../sections.mjs';
 
 const pages = await getCollection('docs', (e) => import.meta.env.DEV || !e.data.draft);
 const cards = visibleSections(import.meta.env.DEV).map((s) => {
-  const first = pages.filter((p) => p.id.startsWith(`${s.dir}/`)).sort((a, b) => a.id.localeCompare(b.id))[0];
-  return { ...s, href: first && `/${first.id}/` };
+  const inside = pages.filter((p) => p.id.startsWith(`${s.dir}/`));
+  const first = pages.find((p) => p.id === s.dir) ?? inside[0];
+  return { ...s, count: inside.length, href: first && `/${first.id}/` };
 }).filter((s) => s.href);
 ---
-{cards.length
-  ? <CardGrid>{cards.map((c) => <LinkCard title={c.label} description={c.about} href={c.href} />)}</CardGrid>
-  : <p>The first material is being prepared.</p>}
+<div class="bl-grid not-content">
+  {cards.map((c) => (
+    <a class="bl-card" href={c.href}>
+      <span class="bl-chip">{c.count} {c.count === 1 ? 'item' : 'items'}</span>
+      <strong>{c.label}</strong>
+      <span>{c.about}</span>
+      <span class="bl-go">Explore &rarr;</span>
+    </a>
+  ))}
+</div>
+{!cards.length && <p>The first material is being prepared.</p>}

@@ -1,0 +1,24 @@
+---
+// Builds the overview from the khutbah file itself, so the outline and hadith are never retyped.
+import { readFileSync } from 'node:fs';
+const { slug, hadith } = Astro.props;
+const html = readFileSync(`./public/read/${slug}.html`, 'utf8');
+const outline = [...html.matchAll(/<h2>([\s\S]*?)<\/h2><span class="time">([^<]*)<\/span>/g)]
+  .map(([, title, time]) => ({ title, time }));
+const found = hadith && html.match(new RegExp(`^${hadith}:\\{[^\\n]*?label:'([^']*)',ar:\`([^\`]*)\`,en:\`([^\`]*)\``, 'm'));
+---
+<div class="not-content">
+  {found && (
+    <figure class="bl-quote">
+      <p class="bl-ar" lang="ar" dir="rtl">{found[2]}</p>
+      <p>{found[3]}</p>
+      <figcaption>{found[1]}</figcaption>
+    </figure>
+  )}
+  <p><a class="bl-button" href={`/read/${slug}.html`}>Open the khutbah &rarr;</a></p>
+  <p class="bl-muted">With tabs for the ayat, hadith, poetry and stories, text sizing and translations.</p>
+  <h2 class="bl-h">Outline</h2>
+  <ol class="bl-outline">
+    {outline.map((s) => <li><span set:html={s.title} /><em>{s.time}</em></li>)}
+  </ol>
+</div>

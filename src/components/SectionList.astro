@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+const { dir } = Astro.props;
+const pages = (await getCollection('docs', (e) => e.id.startsWith(`${dir}/`) && (import.meta.env.DEV || !e.data.draft)))
+  .sort((a, b) => +(b.data.date ?? 0) - +(a.data.date ?? 0));
+const fmt = (d) => d.toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+---
+<div class="bl-grid not-content">
+  {pages.map((p) => (
+    <a class="bl-card" href={`/${p.id}/`}>
+      {p.data.date && <span class="bl-chip">{fmt(p.data.date)}</span>}
+      <strong>{p.data.title}</strong>
+      <span>{p.data.description}</span>
+      <span class="bl-go">Read &rarr;</span>
+    </a>
+  ))}
+</div>

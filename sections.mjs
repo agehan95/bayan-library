@@ -19,6 +19,7 @@ export function visibleSections(includeDrafts = false) {
     if (!existsSync(path)) return false;
     return readdirSync(path, { recursive: true })
       .filter((f) => /\.mdx?$/.test(f))
+      .filter((f) => !/^index\.mdx?$/.test(f)) // a list page alone is not material
       .some((f) => includeDrafts || isPublished(`${path}/${f}`));
   });
 }
