@@ -3,8 +3,11 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 const all = [
   { dir: 'khutbahs', label: 'Khutbahs', about: 'Friday khutbah texts and their sources.' },
-  { dir: 'competition-prep', label: 'Competition Prep', about: 'Study guides for youth competitions.' },
+  { dir: 'quran', label: 'Quran', about: 'Surah studies: context, lessons and practice.' },
+  { dir: 'hadith', label: 'Hadith', about: 'Al-Nawawi’s Forty and other hadith, explained.' },
   { dir: 'seerah', label: 'Seerah', about: 'The life of the Prophet, peace be upon him.' },
+  { dir: 'companions', label: 'Companions', about: 'Lives and lessons of the Companions.' },
+  { dir: 'competition-prep', label: 'Competition Prep', about: 'Study guides for youth competitions.' },
 ];
 
 const isPublished = (file) => {
