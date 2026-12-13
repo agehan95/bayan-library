@@ -1,0 +1,16 @@
+---
+import data from '../data/questions.json';
+const { level, pdf } = Astro.props;
+---
+<p class="not-content"><a class="bl-button" href={pdf} download>Download study pack (PDF)</a></p>
+{data.map((t) => (
+  <section>
+    <h2>{t.topic}</h2>
+    <p>Study: {t.links.map(([label, href], i) => <>{i > 0 && ', '}<a href={href}>{label}</a></>)}</p>
+    <ol class="bl-qs not-content">
+      {t[level].map((x) => (
+        <li><p>{x.q}</p><details><summary>Show answer</summary><p>{x.a}</p></details></li>
+      ))}
+    </ol>
+  </section>
+))}

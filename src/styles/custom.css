@@ -50,3 +50,8 @@ h1#_top { letter-spacing:-.02em; }
 .bl-hero + .bl-grid { margin-top:1.5rem; }
 .bl-hero h2 { line-height:1.25; }
 .bl-button + * , p:has(.bl-button) + p { margin-top:.6rem; }
+
+.bl-qs { padding-inline-start:1.3rem; }
+.bl-qs li { padding:.6rem 0; border-bottom:1px solid var(--bl-line); }
+.bl-qs p { margin:0; }
+.bl-qs summary { cursor:pointer; font-size:var(--sl-text-sm); color:var(--sl-color-text-accent); }
