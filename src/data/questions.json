@@ -5,6 +5,14 @@
    [
     "Surah al-Hujurat",
     "/quran/surah-al-hujurat/"
+   ],
+   [
+    "Ayah by ayah",
+    "/quran/hujurat-ayah-by-ayah/"
+   ],
+   [
+    "Key ayat",
+    "/quran/hujurat-key-ayat/"
    ]
   ],
   "junior": [
@@ -31,6 +39,34 @@
    {
     "q": "What should you do before sharing news?",
     "a": "Check that it is true"
+   },
+   {
+    "q": "In which ayah is the first \"O you who believe\"?",
+    "a": "Ayah 1"
+   },
+   {
+    "q": "In which ayah is the last \"O you who believe\"?",
+    "a": "Ayah 12"
+   },
+   {
+    "q": "Which ayah says the believers are brothers?",
+    "a": "Ayah 10"
+   },
+   {
+    "q": "Which ayah compares backbiting to eating a dead brother's flesh?",
+    "a": "Ayah 12"
+   },
+   {
+    "q": "Which ayah is the last ayah of the surah?",
+    "a": "Ayah 18"
+   },
+   {
+    "q": "Which ayah mentions \"O mankind\"?",
+    "a": "Ayah 13"
+   },
+   {
+    "q": "Why is the surah called \"The Rooms\"?",
+    "a": "Ayah 4 mentions people calling the Prophet ﷺ from outside his rooms. It reminds us to respect privacy."
    }
   ],
   "senior": [
@@ -57,6 +93,59 @@
    {
     "q": "Name three things ayah 12 forbids.",
     "a": "Much suspicion, spying and backbiting"
+   },
+   {
+    "q": "Which ayah teaches to verify news, and which teaches against mocking?",
+    "a": "Verify news: ayah 6. No mocking: ayah 11"
+   },
+   {
+    "q": "What is the lesson of ayah 13 and what makes a person most honoured?",
+    "a": "People are created in tribes to know each other; the most honoured has the most taqwa"
+   },
+   {
+    "q": "What does ayah 4 teach about privacy and manners?",
+    "a": "Do not call out from outside someone's room. Be patient and respect private space"
+   }
+  ]
+ },
+ {
+  "topic": "Surah al-Mu'minoon: the believers",
+  "links": [
+   [
+    "Surah al-Mu'minoon (quran.com)",
+    "https://quran.com/23"
+   ]
+  ],
+  "junior": [
+   {
+    "q": "What is the first thing Allah says about the believers in Surah al-Mu'minoon (ayah 1)?",
+    "a": "They have truly succeeded"
+   },
+   {
+    "q": "After the first ayah, what is the first quality of the successful believers?",
+    "a": "They are humble in their prayer (khushu')"
+   },
+   {
+    "q": "What is the second quality of the successful believers (ayah 3)?",
+    "a": "They turn away from useless and harmful speech"
+   },
+   {
+    "q": "Which quality in ayah 4 is about giving money?",
+    "a": "Zakah"
+   },
+   {
+    "q": "Which Paradise do the believers inherit at the end of the passage?",
+    "a": "Al-Firdaus"
+   }
+  ],
+  "senior": [
+   {
+    "q": "List the qualities of the successful believers in ayat 2 to 9, in order.",
+    "a": "Humble in prayer; turn away from ill speech; pay zakah; guard their private parts; keep trusts and promises; guard their prayers"
+   },
+   {
+    "q": "What is the first and last quality in the passage, and what does that show?",
+    "a": "Humility in prayer is first and guarding prayers is last. Prayer begins and ends the list"
    }
   ]
  },
@@ -104,6 +193,26 @@
    {
     "q": "Who narrated hadith 5 about new things in the religion?",
     "a": "Aisha, may Allah be pleased with her"
+   },
+   {
+    "q": "What is Nawawi hadith 1 about, and how does it begin?",
+    "a": "Intentions. It begins: \"Actions are only by intentions...\""
+   },
+   {
+    "q": "What is Nawawi hadith 2 about, and how does it begin?",
+    "a": "Islam, Iman and Ihsan (Jibril's visit). It begins with Umar describing a man in very white clothes and very black hair who came to the Prophet ﷺ"
+   },
+   {
+    "q": "What is Nawawi hadith 3 about, and how does it begin?",
+    "a": "The five pillars. It begins: \"Islam is built upon five...\""
+   },
+   {
+    "q": "What is Nawawi hadith 4 about, and how does it begin?",
+    "a": "Creation in the womb and final deeds. It begins by describing how each of us is created in our mother's womb"
+   },
+   {
+    "q": "What is Nawawi hadith 5 about, and how does it begin?",
+    "a": "Rejecting new things in religion. It begins: \"Whoever introduces into this matter of ours something that is not from it...\""
    }
   ],
   "senior": [
@@ -157,6 +266,14 @@
    {
     "q": "What is al-Kawthar?",
     "a": "A river Allah gave the Prophet ﷺ"
+   },
+   {
+    "q": "Which night journey did the Prophet ﷺ take from Makkah to Jerusalem?",
+    "a": "Al-Isra'"
+   },
+   {
+    "q": "What is the journey up through the heavens called?",
+    "a": "Al-Mi'raj"
    }
   ],
   "senior": [
@@ -218,6 +335,10 @@
    {
     "q": "In which battle was Mus'ab martyred?",
     "a": "Uhud"
+   },
+   {
+    "q": "Who was the first ambassador of Islam, sent to Madinah?",
+    "a": "Mus'ab ibn Umayr"
    }
   ],
   "senior": [

@@ -33,8 +33,8 @@ article,.quiz,.key{break-before:page} .cover + article{break-before:auto}
 table{border-collapse:collapse} td,th{border:1px solid #e2e8f0;padding:4px 10px;text-align:left}
 a{color:#1b2e7a} li{margin:4px 0;break-inside:avoid} .quiz li{margin-bottom:22px}`;
 
-for (const [level, slug, name] of [['junior', '12-and-under', '12 and under'], ['senior', 'over-12', 'Over 12']]) {
-  const material = data.flatMap((t) => t.links.map(([, href]) => page(href))).join('');
+for (const [level, slug, name] of [['junior', '11-and-under', '11 and under'], ['senior', '12-and-over', '12 and over']]) {
+  const material = [...new Set(data.flatMap((t) => t.links.map(([, href]) => href)).filter((h) => h.startsWith('/')))].map(page).join('');
   const list = (answers) => data.map((t) =>
     `<h3>${t.topic}</h3><ol>${t[level].map((x) => `<li>${answers ? x.a : x.q}</li>`).join('')}</ol>`).join('');
   const html = `<!doctype html><meta charset="utf-8"><title>Study pack ${name}</title>
@@ -47,6 +47,8 @@ ${material}<section class="quiz"><h2>Practice questions</h2>${list(false)}</sect
   writeFileSync(file, html);
   rmSync(out, { force: true });
   execFileSync(browser, ['--headless=new', '--disable-gpu', `--user-data-dir=${join(dir, 'profile')}`,
-    '--no-pdf-header-footer', '--virtual-time-budget=10000', `--print-to-pdf=${out}`, pathToFileURL(file).href], { timeout: 90000, stdio: 'ignore' });
+    '--no-pdf-header-footer', '--virtual-time-budget=10000', `--print-to-pdf=${out}`, pathToFileURL(file).href], { timeout: 90000, stdio: ['ignore','ignore','inherit'] });
+  for (let k = 0; k < 60 && !existsSync(out); k++) await new Promise((r) => setTimeout(r, 500));
+  await new Promise((r) => setTimeout(r, 1500));
   console.log(slug, statSync(out).size, 'bytes');
 }
