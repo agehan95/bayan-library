@@ -7,6 +7,8 @@ sidebar:
   order: 0
 ---
 
+<a href="https://bayan-play.web.app/join-team" style="display:block;text-align:center;background:#ffc800;color:#1a2b5e;font-weight:800;font-size:1.6rem;padding:1.2rem 1rem;border-radius:14px;text-decoration:none;margin:0 0 1.5rem;box-shadow:0 4px 14px rgba(200,134,10,.35)">SIGN UP NOW</a>
+
 The Bayan Institute youth competition has two age groups.
 
 | Age group | Date |
