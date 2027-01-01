@@ -2,6 +2,7 @@
 title: Join the competition
 description: Dates, how teams join at the event, and where to practice.
 date: 2026-12-19
+draft: true
 sidebar:
   label: "Join the competition"
   order: 0

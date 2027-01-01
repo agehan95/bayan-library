@@ -1,0 +1,14 @@
+---
+// How to join, shown on an age group page only while its event is coming up.
+// Switch on by setting show={true} on that page.
+const { show = false, date } = Astro.props;
+---
+{show && (
+  <section>
+    <h2>Join the competition</h2>
+    <p><strong>{date}.</strong> No sign-up is needed in advance. Teams of up to 4 join at the event.</p>
+    <p>Each team uses <strong>one phone</strong>: scan the QR code on the screen, pick a spot, name your team and add your players.</p>
+    <p>Use first names or nicknames only. They are erased 14 days after the event. To ask for earlier removal, write to info@bayaninstitute.net.</p>
+    <p>If your phone closes, scan the code again. If a phone stops working, tell the host, who can move your team to another one with your score kept.</p>
+  </section>
+)}

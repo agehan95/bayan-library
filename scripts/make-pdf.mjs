@@ -17,7 +17,7 @@ const browser = [
 if (!browser) throw new Error('Edge or Chrome is needed to make the PDF');
 
 const page = (href) => {
-  const src = readFileSync(`src/content/docs/${href.replace(/^\/|\/$/g, '')}.md`, 'utf8');
+  const src = readFileSync(href === 'focus' ? 'src/data/focus-12-and-over.md' : `src/content/docs/${href.replace(/^\/|\/$/g, '')}.md`, 'utf8');
   const [, front, ...body] = src.split(/^---\s*$/m);
   const title = JSON.parse(front.match(/^title: (.*)$/m)[1]);
   const html = marked.parse(body.join('---')).replace(/href="\//g, `href="${site}/`);
@@ -34,7 +34,7 @@ table{border-collapse:collapse} td,th{border:1px solid #e2e8f0;padding:4px 10px;
 a{color:#1b2e7a} li{margin:4px 0;break-inside:avoid} .quiz li{margin-bottom:22px}`;
 
 for (const [level, slug, name] of [['junior', '11-and-under', '11 and under'], ['senior', '12-and-over', '12 and over']]) {
-  const focus = level === 'senior' ? ['/competition-prep/focus-12-and-over/'] : [];
+  const focus = level === 'senior' ? ['focus'] : [];
   const material = [...focus, ...new Set(data.flatMap((t) => t.links.map(([, href]) => href)).filter((h) => h.startsWith('/')))].map(page).join('');
   const list = (answers) => data.map((t) =>
     `<h3>${t.topic}</h3><ol>${t[level].map((x) => `<li>${answers ? x.a : x.q}</li>`).join('')}</ol>`).join('');

@@ -6,6 +6,11 @@ const sections = visibleSections(process.argv.includes('dev'));
 
 export default defineConfig({
   site: 'https://learn.bayaninstitute.net',
+  // Hidden pages: old links still land somewhere useful.
+  redirects: {
+    '/competition-prep/join-the-competition': '/competition-prep/',
+    '/competition-prep/focus-12-and-over': '/competition-prep/12-and-over/',
+  },
   integrations: [
     starlight({
       title: 'Bayan Learn',
