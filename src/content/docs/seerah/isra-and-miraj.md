@@ -33,8 +33,12 @@ Most scholars hold that both happened on one night, while he was awake, in body 
 
 ([Bukhari 3887](https://sunnah.com/bukhari:3887), from Malik ibn Sa'sa'ah; see also [Bukhari 349](https://sunnah.com/bukhari:349) and [Muslim 162](https://sunnah.com/muslim:162a))
 
-## The three vessels
-Three vessels were brought to him: one of **wine**, one of **milk** and one of **honey**. He took the **milk**, and Jibril said this is the religion of Islam that he and his followers follow. ([Bukhari 3887](https://sunnah.com/bukhari:3887)) In another narration he is offered milk and wine, chooses milk, and is told he was guided to the *fitrah*, the natural way. ([Bukhari 5576](https://sunnah.com/bukhari:5576))
+## The vessels offered to him
+**Two vessels: milk and wine.** Abu Hurairah narrates that the Prophet ﷺ said two vessels were brought to him, one with milk and one with wine, and he was told to drink whichever he wished. He took the milk and drank it, and was told: **"You have taken the fitrah"** (the natural way). Had he taken the wine, his nation would have gone astray. ([Bukhari 3394](https://sunnah.com/bukhari:3394))
+
+<p class="bl-ar" lang="ar" dir="rtl">ثُمَّ أُتيتُ بإناءَينِ: في أحَدِهما لَبَنٌ، وفي الآخَرِ خَمرٌ، فقال: اشرَبْ أيَّهما شِئتَ، فأخَذتُ اللَّبَنَ فشَرِبتُه، فقيلَ: أخَذتَ الفِطرةَ، أما إنَّكَ لو أخَذتَ الخَمرَ غَوَت أُمَّتُكَ</p>
+
+**Three vessels.** In another narration, vessels of wine, milk and honey were brought to him. He took the milk, and Jibril said this is the religion of Islam that he and his followers follow. ([Bukhari 3887](https://sunnah.com/bukhari:3887))
 
 ## What he saw
 - **Al-Kawthar**, the river Allah gave him, with banks of hollow pearl domes and soil like fragrant musk. ([Bukhari 6581](https://sunnah.com/bukhari:6581))

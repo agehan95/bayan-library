@@ -28,7 +28,7 @@ For ayah questions, you may answer with the ayah number, or any part of the ayah
 ## Al-Isra' and al-Mi'raj
 - Where the night journey started and ended.
 - Which prophet was in which heaven.
-- The vessels offered to the Prophet ﷺ, and which he chose.
+- The vessels offered to the Prophet ﷺ, which he chose, and what he was told (Bukhari 3394).
 - The number of prayers, who advised him, and the reward.
 - How he answered Quraysh.
 
