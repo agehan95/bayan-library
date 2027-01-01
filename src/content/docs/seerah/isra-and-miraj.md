@@ -29,9 +29,12 @@ Most scholars hold that both happened on one night, while he was awake, in body 
 | Seventh | Ibrahim |
 
 4. He was shown **al-Bayt al-Ma'mur**, where seventy thousand angels pray each day and never return to it, and **Sidrat al-Muntaha**, the Lote Tree of the furthest limit.
-5. **The prayer** was made obligatory: first fifty. Musa advised him to ask for it to be reduced, until it became five, each good deed rewarded ten times.
+5. **The prayer** was made obligatory: first fifty. Musa advised him to ask for it to be reduced, until it became five, each good deed rewarded ten times, so the five carry the reward of fifty ([Bukhari 349](https://sunnah.com/bukhari:349)).
 
 ([Bukhari 3887](https://sunnah.com/bukhari:3887), from Malik ibn Sa'sa'ah; see also [Bukhari 349](https://sunnah.com/bukhari:349) and [Muslim 162](https://sunnah.com/muslim:162a))
+
+## The three vessels
+Three vessels were brought to him: one of **wine**, one of **milk** and one of **honey**. He took the **milk**, and Jibril said this is the religion of Islam that he and his followers follow. ([Bukhari 3887](https://sunnah.com/bukhari:3887)) In another narration he is offered milk and wine, chooses milk, and is told he was guided to the *fitrah*, the natural way. ([Bukhari 5576](https://sunnah.com/bukhari:5576))
 
 ## What he saw
 - **Al-Kawthar**, the river Allah gave him, with banks of hollow pearl domes and soil like fragrant musk. ([Bukhari 6581](https://sunnah.com/bukhari:6581))

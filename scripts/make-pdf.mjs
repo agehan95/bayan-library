@@ -34,7 +34,8 @@ table{border-collapse:collapse} td,th{border:1px solid #e2e8f0;padding:4px 10px;
 a{color:#1b2e7a} li{margin:4px 0;break-inside:avoid} .quiz li{margin-bottom:22px}`;
 
 for (const [level, slug, name] of [['junior', '11-and-under', '11 and under'], ['senior', '12-and-over', '12 and over']]) {
-  const material = [...new Set(data.flatMap((t) => t.links.map(([, href]) => href)).filter((h) => h.startsWith('/')))].map(page).join('');
+  const focus = level === 'senior' ? ['/competition-prep/focus-12-and-over/'] : [];
+  const material = [...focus, ...new Set(data.flatMap((t) => t.links.map(([, href]) => href)).filter((h) => h.startsWith('/')))].map(page).join('');
   const list = (answers) => data.map((t) =>
     `<h3>${t.topic}</h3><ol>${t[level].map((x) => `<li>${answers ? x.a : x.q}</li>`).join('')}</ol>`).join('');
   const html = `<!doctype html><meta charset="utf-8"><title>Study pack ${name}</title>
