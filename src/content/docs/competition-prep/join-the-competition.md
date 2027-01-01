@@ -7,6 +7,10 @@ sidebar:
   order: 0
 ---
 
+:::danger[Being edited]
+This study material and the practice questions are being edited and may be updated without notice.
+:::
+
 **No sign-up is needed in advance.** Teams join at the event.
 
 The Bayan Institute youth competition has two age groups.
