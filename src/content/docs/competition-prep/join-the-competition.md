@@ -30,7 +30,7 @@ Your team captain will give you a **team code**. Ask a parent or guardian to sig
 
 ## Practice
 
-Anyone can try the practice questions. They are not saved, and no sign-in is needed.
+Anyone can try the practice questions. They are not saved, and no sign-in is needed. The practice set is being edited, so questions may be added or changed without notice.
 
 **[Take the practice assessment](https://bayan-play.web.app/practice)**
 
@@ -38,4 +38,6 @@ The study guides for each age group are on this site: [11 and under](/competitio
 
 ## On competition day
 
-For the buzzer rounds, players open **bayan-play.web.app/buzz** on a phone and enter their team code.
+For the buzzer rounds, each team uses **one phone**. Scan the QR code on the screen, pick a spot, name your team and add your players. No code is needed.
+
+If your phone closes or goes back, scan the code again. If a phone stops working, tell the host, who can move your team to another one with your score kept.
