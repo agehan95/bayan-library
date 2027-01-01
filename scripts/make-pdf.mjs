@@ -39,7 +39,7 @@ for (const [level, slug, name] of [['junior', '11-and-under', '11 and under'], [
     `<h3>${t.topic}</h3><ol>${t[level].map((x) => `<li>${answers ? x.a : x.q}</li>`).join('')}</ol>`).join('');
   const html = `<!doctype html><meta charset="utf-8"><title>Study pack ${name}</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet"><style>${css}</style>
-<div class="cover"><img src="data:image/png;base64,${logo}" alt=""><h1>Competition Study Pack</h1><p>${name}</p><p>${site}</p></div>
+<div class="cover"><img src="data:image/png;base64,${logo}" alt=""><h1>Competition Study Pack</h1><p>${name}</p><p>${site}</p><p><b>This study pack is being edited and may be updated without notice.</b></p></div>
 ${material}<section class="quiz"><h2>Practice questions</h2>${list(false)}</section><section class="key"><h2>Answer key</h2>${list(true)}</section>`;
   const dir = mkdtempSync(join(tmpdir(), 'pack-'));
   const file = join(dir, 'pack.html');
