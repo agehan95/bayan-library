@@ -20,7 +20,7 @@ const page = (href) => {
   const src = readFileSync(href === 'focus' ? 'src/data/focus-12-and-over.md' : `src/content/docs/${href.replace(/^\/|\/$/g, '')}.md`, 'utf8');
   const [, front, ...body] = src.split(/^---\s*$/m);
   const title = JSON.parse(front.match(/^title: (.*)$/m)[1]);
-  const html = marked.parse(body.join('---')).replace(/href="\//g, `href="${site}/`);
+  const html = marked.parse(body.join('---').replace(/^\*\*Jump to:\*\*.*$/m, '').replace(/\[([^\]]*)\]\(#[^)]*\)/g, '$1')).replace(/href="\//g, `href="${site}/`);
   return `<article><h2>${title}</h2>${html}</article>`;
 };
 
