@@ -1,6 +1,6 @@
 ---
 title: Competition Prep
-description: Study guides, sign-up and practice for the Bayan Institute youth competition.
+description: Study guides and practice for the Bayan Institute youth competition.
 sidebar:
   label: "Overview"
   order: -1
