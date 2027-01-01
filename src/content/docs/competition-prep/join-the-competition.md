@@ -14,7 +14,7 @@ The Bayan Institute youth competition has two age groups.
 | Age group | Date |
 | --- | --- |
 | 11 and under | Saturday, December 26, 2026 |
-| 12 and over | Thursday, December 31, 2026 |
+| 12 and over | Saturday, January 2, 2027 |
 
 Each team can have up to 4 players, and a team can be smaller.
 
